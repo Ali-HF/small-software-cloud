@@ -142,3 +142,15 @@ c:\vibes\cloud/
 - [x] **Zero-Trust Security**: Sandboxed iframe without `allow-same-origin`, strict CSP blocking unauthorized network requests, host postMessage validation.
 - [x] **Version History & Iteration**: Chat-style iteration box with version history tracking and 1-click rollback.
 - [x] **Production Polish**: 3 pre-built demo apps, responsive mobile layout, clean dark aesthetic, and full TypeScript typing.
+
+---
+
+## Share CLI (`npm run share`)
+
+Publish or inspect local single-file HTML apps directly from the terminal using the included CLI (`cli/index.mjs`):
+
+```bash
+npm run share
+```
+
+Configure `SHARE_GATEWAY_URL` and `SHARE_DASHBOARD_PORT` in `.env.local` (see `.env.example`) to point at your local or deployed gateway.
